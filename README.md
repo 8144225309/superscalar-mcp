@@ -1,4 +1,6 @@
 # superscalar-mcp
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-8144225309-superscalar-mcp-c5856a46/badge.svg)](https://www.tensorblock.co/mcp/servers/github-8144225309-superscalar-mcp-c5856a46)
+
 
 MCP server for [SuperScalar](https://github.com/8144225309/SuperScalar) — Bitcoin Lightning channel factories that onboard N users in one shared UTXO. No soft fork required.
 
